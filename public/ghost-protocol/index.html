@@ -227,6 +227,17 @@
         },
         "price": "97",
         "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Ghost Protocol done-with-you",
+          "description": "One 60-minute call. Run Ghost Protocol searches together. Client submits opt-outs. Includes the $17 Digital Ghost Protocol file."
+        },
+        "price": "97",
+        "priceCurrency": "USD",
+        "url": "https://buy.stripe.com/aFabJ00Ye40keuh3Y8c7u07"
       }
     ]
   }
@@ -948,6 +959,97 @@ h3.product-name {
 .btn-get.outline { background: transparent; color: var(--text); border: 1px solid var(--border-hi); }
 .btn-get.outline:hover { border-color: var(--text-dim); color: var(--white); }
 
+.dwy-section {
+  padding: 80px 0;
+  border-top: 1px solid var(--border);
+  background: rgba(0,230,118,0.02);
+}
+.dwy-card {
+  background: var(--card);
+  border: 1px solid rgba(0,230,118,0.25);
+  border-radius: 10px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 36px;
+  align-items: start;
+}
+@media (max-width: 860px) {
+  .dwy-card { grid-template-columns: 1fr; padding: 28px; }
+}
+.dwy-price {
+  font-family: var(--serif);
+  font-size: 48px;
+  color: var(--white);
+  line-height: 1;
+  margin: 12px 0 8px;
+}
+.dwy-price span { font-size: 18px; color: var(--text-dim); margin-left: 6px; }
+.dwy-list {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+}
+.dwy-list li {
+  display: flex;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.5;
+}
+.dwy-list li:last-child { border-bottom: none; }
+.dwy-list li::before {
+  content: '→';
+  color: var(--green);
+  font-family: var(--mono);
+  font-size: 11px;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.dwy-aside {
+  background: rgba(0,0,0,0.25);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px;
+}
+.dwy-aside h4 {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin: 0 0 14px;
+}
+.dwy-aside ul {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+}
+.dwy-aside li {
+  font-size: 13px;
+  color: var(--text-dim);
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+  line-height: 1.5;
+}
+.dwy-aside li:last-child { border-bottom: none; }
+.dwy-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.dwy-actions .btn-get { justify-content: center; width: 100%; box-sizing: border-box; }
+.dwy-note {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-dim);
+  letter-spacing: 0.04em;
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
 /* ── QUIZ SPOTLIGHT ── */
 .quiz-section {
   padding: 100px 0;
@@ -1625,6 +1727,42 @@ hr.sec-div {
   </div>
 </section>
 
+<!-- DONE-WITH-YOU -->
+<section class="dwy-section" id="done-with-you">
+  <div class="wrap">
+    <div class="section-label reveal">Need a hand</div>
+    <h2 class="section-title reveal">Do it with me.<br><em>One call. Same system.</em></h2>
+    <p class="section-sub reveal">The $17 file is for people who want to run the steps alone. If you already found your address on a broker site and want someone walking the process with you, book the done-with-you call.</p>
+    <div class="dwy-card reveal">
+      <div>
+        <div class="product-tag tag-core">Done-with-you</div>
+        <div class="dwy-price">$97<span>one call</span></div>
+        <p class="product-desc" style="margin-top:8px;">Sixty minutes on a call. We run the Ghost Protocol searches together. You submit the opt-outs on your own accounts while I watch. You keep the $17 Digital Ghost Protocol file so the quarterly re-check is still yours.</p>
+        <ul class="dwy-list">
+          <li>Live search of your name across the brokers in the guide</li>
+          <li>You click the opt-outs. I stay on the call and keep you moving</li>
+          <li>Digital Ghost Protocol HTML file included ($17 value)</li>
+          <li>Hard stop at the brokers already in the guide — no new research mid-call</li>
+        </ul>
+      </div>
+      <div class="dwy-aside">
+        <h4>Not included</h4>
+        <ul>
+          <li>Family / household members (use Family Protection Protocol)</li>
+          <li>Credit freezes beyond pointing you at the bureau sites</li>
+          <li>Fixing your Facebook, Instagram, or full social lockdown</li>
+          <li>Ongoing monitoring after the call</li>
+        </ul>
+        <div class="dwy-actions">
+          <a href="https://buy.stripe.com/aFabJ00Ye40keuh3Y8c7u07" class="btn-get green">Book the $97 call →</a>
+          <a href="https://unlovedproductions.gumroad.com/l/Ghost-protocol" class="btn-get outline">Just the $17 file →</a>
+        </div>
+        <div class="dwy-note">After Stripe, email hello@unlovedproductions.com with two time windows and your timezone. Prefer PayPal? Same email — say so and I send an invoice.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- QUIZ SPOTLIGHT -->
 <section class="quiz-section" id="quiz">
   <div class="wrap">
@@ -1649,8 +1787,7 @@ hr.sec-div {
           <li><div class="q-num">Q5</div>Do you post location check-ins or tagged photos publicly?</li>
           <li><div class="q-num">+5</div>Five more questions assessing your full risk profile...</li>
         </ul>
-        <div style="font-family:var(--serif);font-style:italic;font-size:17px;color:var(--text);line-height:1.6;border-top:1px solid var(--border);padding-top:20px;">"Found my home address on 9 different sites. Removed in one afternoon using the Ghost Protocol."</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--text-dim);margin-top:8px;">— Ghost Protocol User</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--text-dim);margin-top:20px;padding-top:20px;border-top:1px solid var(--border);letter-spacing:.05em;">Take the quiz first. Buy only if the score says you need the system.</div>
       </div>
     </div>
   </div>
@@ -1676,23 +1813,6 @@ hr.sec-div {
       <div class="proof-num-cell">
         <div class="pnc-val">$0</div>
         <div class="pnc-key">Cost of every tool used</div>
-      </div>
-    </div>
-    <div class="testimonial-grid reveal">
-      <div class="testimonial">
-        <div class="t-stars">★★★★★</div>
-        <div class="t-quote">"Searched my name and found my address, phone, and my kids' names listed on seven different sites. Removed everything using the opt-out links — took about two hours."</div>
-        <div class="t-author">// Verified Buyer · Parent of 3</div>
-      </div>
-      <div class="testimonial">
-        <div class="t-stars">★★★★★</div>
-        <div class="t-quote">"I had no idea how much was out there. The quiz alone was a wake-up call. The Ghost Protocol walked me through every step — nothing vague, just exact instructions."</div>
-        <div class="t-author">// Verified Buyer · Small Business Owner</div>
-      </div>
-      <div class="testimonial">
-        <div class="t-stars">★★★★★</div>
-        <div class="t-quote">"Got the family bundle. Helped my 74-year-old mother freeze her credit and set up call screening. The conversation script actually worked — she didn't push back at all."</div>
-        <div class="t-author">// Verified Buyer · Adult Child of Elderly Parent</div>
       </div>
     </div>
   </div>
@@ -1724,9 +1844,10 @@ hr.sec-div {
     <p class="final-sub reveal">Every day you wait is another day your home address, phone number, and family details are available to anyone who searches. It takes one afternoon to fix. Start with the free quiz — no email required.</p>
     <div class="final-actions reveal">
       <a href="/privacy-quiz" class="btn-primary">Run My Free Exposure Scan →</a>
-      <a href="https://unlovedproductions.gumroad.com/l/Ghost-protocol" class="btn-secondary">Get the Ghost Protocol</a>
+      <a href="https://unlovedproductions.gumroad.com/l/Ghost-protocol" class="btn-secondary">Get the Ghost Protocol — $17</a>
+      <a href="https://buy.stripe.com/aFabJ00Ye40keuh3Y8c7u07" class="btn-secondary">Done-with-you call — $97</a>
     </div>
-    <div class="final-note reveal">Free quiz · No email required · Instant results · 30-day money-back guarantee</div>
+    <div class="final-note reveal">Free quiz · No email required · Instant results · 30-day money-back on the $17 file</div>
   </div>
 </section>
 
@@ -2707,6 +2828,7 @@ hr.sec-div {
       <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:4px;">
         <a href="/privacy-quiz" target="_blank" style="display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);font-size:13px;transition:color .2s;" onmouseover="this.style.color='var(--green)'" onmouseout="this.style.color='var(--text)'">Free Privacy Quiz <span style="font-family:var(--mono);font-size:10px;color:var(--green);">↗</span></a>
         <a href="https://unlovedproductions.gumroad.com/l/Ghost-protocol" target="_blank" style="display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);font-size:13px;transition:color .2s;" onmouseover="this.style.color='var(--green)'" onmouseout="this.style.color='var(--text)'">Ghost Protocol — $17 <span style="font-family:var(--mono);font-size:10px;color:var(--green);">↗</span></a>
+        <a href="https://buy.stripe.com/aFabJ00Ye40keuh3Y8c7u07" target="_blank" style="display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);font-size:13px;transition:color .2s;" onmouseover="this.style.color='var(--green)'" onmouseout="this.style.color='var(--text)'">Done-with-you call — $97 <span style="font-family:var(--mono);font-size:10px;color:var(--green);">↗</span></a>
         <a href="https://privacy.ca.gov/drop" target="_blank" style="display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);font-size:13px;transition:color .2s;" onmouseover="this.style.color='var(--cyan)'" onmouseout="this.style.color='var(--text)'">California DROP Portal <span style="font-family:var(--mono);font-size:10px;color:var(--cyan);">↗</span></a>
         <a href="https://haveibeenpwned.com" target="_blank" style="display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);font-size:13px;transition:color .2s;" onmouseover="this.style.color='var(--cyan)'" onmouseout="this.style.color='var(--text)'">Check Data Breaches — HIBP <span style="font-family:var(--mono);font-size:10px;color:var(--cyan);">↗</span></a>
         <a href="https://globalprivacycontrol.org" target="_blank" style="display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);font-size:13px;transition:color .2s;" onmouseover="this.style.color='var(--cyan)'" onmouseout="this.style.color='var(--text)'">Test Your GPC Signal <span style="font-family:var(--mono);font-size:10px;color:var(--cyan);">↗</span></a>
@@ -2729,7 +2851,7 @@ hr.sec-div {
       <div class="footer-links">
         <a href="#system">System</a>
         <a href="#products">Products</a>
-        <a href="#blog">Blog</a>
+        <a href="#done-with-you">$97 Call</a>
         <a href="#quiz">Free Quiz</a>
         <a href="https://unlovedproductions.gumroad.com/l/Ghost-protocol">Buy Now</a>
       </div>
