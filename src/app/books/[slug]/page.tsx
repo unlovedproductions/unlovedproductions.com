@@ -137,9 +137,11 @@ export default async function BookPage({ params }: Props) {
 
           {related.length > 0 && (
             <div className="mt-16 pt-16 border-t border-[#1a1a1a]">
-              <p className="text-xs uppercase tracking-widest text-[#8B3A62] mb-6">More titles</p>
+              <p className="text-xs uppercase tracking-widest text-[#8B3A62] mb-6">
+                {book.series ? 'More in this series' : 'More titles'}
+              </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                {related.map((relatedBook) => (
+                {related.slice(0, 4).map((relatedBook) => (
                   <Link
                     key={relatedBook.id}
                     href={`/books/${relatedBook.id}`}
@@ -149,6 +151,7 @@ export default async function BookPage({ params }: Props) {
                       {relatedBook.series
                         ? `${relatedBook.series.name} · Book ${relatedBook.series.position}`
                         : relatedBook.category}
+                      {relatedBook.status === 'live' ? ' · Live' : ''}
                     </p>
                     <p className="font-display text-lg group-hover:text-[#8B3A62] transition-colors">
                       {relatedBook.title}

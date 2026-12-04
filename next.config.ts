@@ -5,6 +5,15 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.resolve(process.cwd()),
   },
+  async redirects() {
+    return [
+      {
+        source: "/books/stoic-shadow-work-journal",
+        destination: "/books/stoic-avoidance",
+        permanent: true,
+      },
+    ];
+  },
   async rewrites() {
     return [
       {

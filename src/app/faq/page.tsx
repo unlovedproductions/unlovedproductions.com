@@ -40,7 +40,7 @@ const faqs = [
   {
     question: 'Do you publish books?',
     answer:
-      'UnlovedProductions has titles in preparation for Amazon KDP: The Stoic Collection (Stoic Foundations and Stoic Shadow Work Journal) and Big Easy Coloring Book for Toddlers Ages 2-5. They are not live on Amazon yet. See /books for the catalog; buy links appear when a listing is approved.',
+      'Yes. Live on Amazon: Big Easy Coloring Books for Toddlers and Large Print Sudoku for Seniors with Poor Vision. The Stoic Collection (Stoic Foundations and Stoic Avoidance) is in the publishing pipeline. See /books for buy links and catalog.',
   },
   {
     question: 'How do I contact unlovedproductions?',

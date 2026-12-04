@@ -3,9 +3,12 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Navbar } from '@/components/navbar';
+import { BookCover } from '@/components/book-cover';
 import { products, manifesto, upcomingProducts } from '@/config/site';
-import { books } from '@/config/books';
+import { featuredHomeBooks } from '@/config/books';
 import { ArrowRight } from 'lucide-react';
+
+const homeBooks = featuredHomeBooks();
 
 const taglines = [
   "Built for the ones nobody built for.",
@@ -97,7 +100,10 @@ export default function Home() {
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
             <div>
               <p className="text-xs uppercase tracking-widest text-[#8B3A62] mb-3">Books</p>
-              <h2 className="font-display text-4xl md:text-5xl">Coming to Amazon KDP</h2>
+              <h2 className="font-display text-4xl md:text-5xl">The imprint</h2>
+              <p className="text-[#a0a0a0] mt-4 max-w-xl">
+                Workbooks, toddler coloring, and large-print puzzles — live on Amazon when published.
+              </p>
             </div>
             <Link
               href="/books"
@@ -107,12 +113,15 @@ export default function Home() {
             </Link>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {books.map((book) => (
+            {homeBooks.map((book) => (
               <Link
                 key={book.id}
                 href={`/books/${book.id}`}
                 className="group border border-[#1f1f1f] bg-[#111111] p-6 hover:border-t-[#8B3A62] hover:translate-y-[-4px] transition-all duration-300"
               >
+                <div className="mb-5 max-w-[160px]">
+                  <BookCover book={book} className="shadow-none" />
+                </div>
                 <p className="text-xs uppercase tracking-widest text-[#8B3A62] mb-3">
                   {book.series
                     ? `${book.series.name} · Book ${book.series.position}`
@@ -120,7 +129,9 @@ export default function Home() {
                 </p>
                 <h3 className="font-display text-2xl mb-2">{book.title}</h3>
                 <p className="text-sm text-[#a0a0a0] mb-4">{book.subtitle}</p>
-                <p className="text-xs uppercase tracking-widest text-[#808080]">Coming soon</p>
+                <p className="text-xs uppercase tracking-widest text-[#808080]">
+                  {book.status === 'live' ? 'Buy on Amazon' : 'Coming soon'}
+                </p>
               </Link>
             ))}
           </div>

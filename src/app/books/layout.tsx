@@ -4,9 +4,18 @@ import { generateMetadata as buildMetadata } from '@/lib/metadata';
 export const metadata: Metadata = buildMetadata({
   title: 'Books',
   description:
-    'Titles from UnlovedProductions in preparation for Amazon KDP — The Stoic Collection guided workbooks and a toddler coloring book. Not live on Amazon yet.',
+    'Paperbacks from UnlovedProductions — Big Easy toddler coloring and large-print sudoku live on Amazon; The Stoic Collection still in the pipeline.',
   path: '/books',
-  keywords: ['books', 'KDP', 'The Stoic Collection', 'coloring book', 'UnlovedProductions'],
+  keywords: [
+    'books',
+    'KDP',
+    'The Stoic Collection',
+    'Stoic Avoidance',
+    'coloring book',
+    'toddler trucks coloring',
+    'large print sudoku',
+    'UnlovedProductions',
+  ],
 });
 
 export default function BooksLayout({ children }: { children: React.ReactNode }) {
